@@ -1,0 +1,17 @@
+{
+  "name": "lastwill",
+  "version": "0.0.1",
+  "description": "MCP server that helps AI agents write attestable code — the companion to attestament",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc",
+    "check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.7"
+  },
+  "peerDependencies": {
+    "@modelcontextprotocol/sdk": "^1.0"
+  }
+}
